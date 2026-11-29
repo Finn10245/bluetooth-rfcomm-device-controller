@@ -11,8 +11,9 @@ SRC = \
 	src/log.c
 
 OBJ = $(SRC:.c=.o)
-
 TARGET = blt_hsm
+
+.PHONY: all clean
 
 all: $(TARGET)
 
@@ -21,4 +22,3 @@ $(TARGET): $(OBJ)
 
 clean:
 	rm -f $(OBJ) $(TARGET)
-
